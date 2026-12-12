@@ -1,5 +1,6 @@
 # 💠 SOVEREIGN LEDGER 3D — Multi-Bank Wealth Unifier & ML Fraud Radar
 
+[![Live App](https://shields.io🚀_LAUNCH_LIVE_COCKPIT-Streamlit_Cloud-2DD4BF?style=for-the-badge)](https://sovereign-wealth-unifier.streamlit.app)
 ![Python](https://shields.io)
 ![Machine Learning](https://shields.io)
 ![FinTech](https://shields.io)
@@ -8,17 +9,47 @@
 
 ---
 
+## 🌐 Live Interactive Deployment
+👉 **[Click Here to Launch SOVEREIGN LEDGER 3D Live](https://sovereign-wealth-unifier.streamlit.app)**
+
+---
+
+## 🎯 The Problem & Institutional Solution
+- **The Challenge:** Ultra-high-net-worth family offices manage capital across 15–30 private banks, each issuing disparate statement formats—creating manual reconciliation bottlenecks where duplicate wire transfers and unauthorized fees go unnoticed.
+- **The Solution:** **Sovereign Ledger 3D** automatically standardizes multi-custodian feeds into a unified Net Worth dashboard while running an unsupervised ML anomaly radar to freeze high-risk transfers before settlement.
+
+---
+
 ## ⚡ Core Technical Capabilities
-- **Multi-Custodian Ledger Unification:** Standardizes disparate institutional bank CSV feeds into a unified Net Worth & Liquidity Trajectory dashboard.
-- **Duplicate Wire Shield:** Detects accidental or malicious duplicate vendor and aviation wire transfers automatically.
-- **Unsupervised ML Anomaly Radar:** Uses `IsolationForest` outlier detection to flag statistical anomalies and unverified high-value offshore wires.
+- **Multi-Custodian Ledger Unification:** Merges institutional bank CSV feeds into real-time Net Volume, Verified Liquid Capital, and At-Risk metrics.
+- **Duplicate Wire Shield:** Identifies identical vendor, aviation, or escrow wire transfers across overlapping statement cycles.
+- **Unsupervised ML Anomaly Radar:** Uses `IsolationForest` outlier detection to flag statistical outliers and unverified high-value offshore wires visually on a scatter radar.
+- **One-Click Master Export:** Generates an audited, standardized `.csv` master ledger ready for institutional accounting.
 
 ---
 
 ## 🏗️ System Architecture
 ```text
-[Multi-Bank CSV Feeds] ──▶ [Pandas Schema Normalizer] ──▶ [Duplicate Check + Isolation Forest ML] ──▶ [3D Spatial Cockpit + Clean Export]
+┌─────────────────────────────┐      ┌─────────────────────────────┐
+│  Multi-Bank CSV Feeds       │      │  Custom Custodian Upload    │
+└──────────────┬──────────────┘      └──────────────┬──────────────┘
+               └─────────────────┬──────────────────┘
+                                 ▼
+                  [Pandas Schema Normalizer]
+                                 │
+                                 ▼
+        ┌─────────────────────────────────────────────────┐
+        │         DUAL-LAYER AUDIT & ML ENGINE            │
+        │  1. Exact Duplicate Wire Detector               │
+        │  2. Isolation Forest Outlier Model              │
+        └────────────────────────┬────────────────────────┘
+                                 ▼
+        ┌─────────────────────────────────────────────────┐
+        │   3D Spatial Cockpit + Audited CSV Export       │
+        └─────────────────────────────────────────────────┘
 ```
+
+---
 
 ## 🚀 Run Locally
 ```bash
